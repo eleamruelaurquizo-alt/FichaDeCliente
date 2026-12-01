@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --costasol-navy: #0D2744;
+  --costasol-sage: #C5D3C5;
+  --costasol-rose: #C37D86;
+  --costasol-cream: #FDF6E9;
+  --costasol-navy-dark: #071729;
+  --costasol-sage-dark: #4A634A;
+  --costasol-rose-dark: #9E525C;
+}
+
+body {
+  background-color: #F8F6F0;
+  color: #0D2744;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom CostaSol color utility helper classes */
+.bg-costasol-navy { background-color: #0D2744; }
+.text-costasol-navy { color: #0D2744; }
+.border-costasol-navy { border-color: #0D2744; }
+
+.bg-costasol-sage { background-color: #C5D3C5; }
+.text-costasol-sage-dark { color: #3F573F; }
+.border-costasol-sage { border-color: #B5C6B5; }
+
+.bg-costasol-rose { background-color: #C37D86; }
+.text-costasol-rose { color: #C37D86; }
+.text-costasol-rose-dark { color: #8F434C; }
+.border-costasol-rose { border-color: #C37D86; }
+
+.bg-costasol-cream { background-color: #FDF6E9; }
+.border-costasol-cream { border-color: #EFE4D0; }

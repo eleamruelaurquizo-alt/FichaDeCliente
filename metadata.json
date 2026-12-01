@@ -1,0 +1,6 @@
+{
+  "name": "CostaSol - Ficha del Cliente & Gestión Post-Cotización",
+  "description": "Sistema integral de Ficha del Cliente, recolección documental Full Kit 1 y 2, revisión de Buró Equifax, minutas notariales, cronograma de obras, elección de acabados y gestión de desistimientos para CostaSol Guayaquil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
